@@ -1,1 +1,1 @@
-{"version": "20261122-10", "deploy": "2026-11-22T22:00:00Z"}
+{"version":"20261130-21-safe-deploy","deploy":"2026-11-30T21:00:00Z","changes":"Safe deploy: reverted broken sed edits, Angelo Faraci link fix via attribute only, proiezioni via JS injection, SW v7, no hydration break"}
