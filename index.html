@@ -44,4 +44,75 @@ d.innerHTML='<h2 class="pi-title">Pochi Attimi sul grande schermo — Tour 2026<
 var target=document.querySelector('#photobook')||document.querySelector('#premi')||document.querySelector('#contatti');
 if(target)target.parentNode.insertBefore(d,target);
 })();
+</script><script>
+(function(){
+// STEP 1: Remove CSS override that kills Framer Motion animations
+var styles = document.querySelectorAll('style');
+styles.forEach(function(s){
+  var t = s.textContent || '';
+  if (t.indexOf('filter: none !important') !== -1 && t.indexOf('progressbar') !== -1) {
+    s.remove();
+  }
+});
+
+// STEP 2: Check if intro overlay exists
+var existing = document.querySelector('[role="progressbar"][aria-label*="Maria Antonina"]');
+if (existing) {
+  // Framer Motion overlay exists — CSS override removed, it should animate now
+  // But on mobile, Framer Motion might load slowly. Add a CSS fallback.
+  return;
+}
+
+// STEP 3: No Framer Motion overlay — inject CSS-only intro
+var isMobile = window.innerWidth < 768 || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+var duration = isMobile ? 5 : 7; // seconds
+
+var style = document.createElement('style');
+style.id = 'intro-css-only-fix';
+style.textContent = [
+  '@keyframes introFixBar { from{height:0} to{height:12vh} }',
+  '@keyframes introFixFadeUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }',
+  '@keyframes introFixGlow { 0%{opacity:0;transform:scale(0.4)} 50%{opacity:0.6;transform:scale(1.1)} 100%{opacity:0.3;transform:scale(1.2)} }',
+  '@keyframes introFixFadeOut { to{opacity:0;visibility:hidden;pointer-events:none} }',
+  '@keyframes introFixProgress { from{transform:translateX(-100%)} to{transform:translateX(100%)} }',
+  '#intro-fix-overlay{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#803322 0%,#7C2D12 35%,#5C2419 70%,#4A1C14 100%);animation:introFixFadeOut 1s ease-out forwards;animation-delay:' + (duration - 1) + 's}',
+  '#intro-fix-overlay .bar{position:absolute;left:0;right:0;background:#000;animation:introFixBar 1s cubic-bezier(0.7,0,0.3,1) forwards}',
+  '#intro-fix-overlay .bar-top{top:0}',
+  '#intro-fix-overlay .bar-bot{bottom:0;animation-delay:0.1s}',
+  '#intro-fix-overlay .glow{position:absolute;width:70vw;height:70vw;max-width:500px;max-height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,215,0,0.15) 0%,transparent 70%);animation:introFixGlow 1.5s ease-out 0.2s forwards}',
+  '#intro-fix-overlay .content{position:relative;z-index:4;text-align:center;padding:0 1.5rem}',
+  '#intro-fix-overlay .icon{margin-bottom:1.5rem;opacity:0;animation:introFixFadeUp 1s ease-out 0.5s forwards}',
+  '#intro-fix-overlay .tag{font-family:Inter,sans-serif;font-size:clamp(9px,1.6vw,11px);font-weight:600;text-transform:uppercase;letter-spacing:0.55em;color:#FF6B35;margin-bottom:2rem;opacity:0;animation:introFixFadeUp 1s ease-out 0.8s forwards}',
+  '#intro-fix-overlay h1{font-family:Italiana,Cormorant Garamond,serif;font-size:clamp(2.5rem,9vw,5rem);line-height:1.05;margin:0 0 0.5rem;opacity:0;animation:introFixFadeUp 1s ease-out 1.5s forwards}',
+  '#intro-fix-overlay h1 .white{display:block;color:#f5efe4;text-shadow:0 0 60px rgba(245,239,228,0.25)}',
+  '#intro-fix-overlay h1 .gold{display:block;background:linear-gradient(180deg,#f5d99a 0%,#c9a96a 45%,#8a6f3f 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-style:italic}',
+  '#intro-fix-overlay .prof{font-family:Cormorant Garamond,serif;font-size:clamp(0.8rem,2.2vw,1rem);font-style:italic;color:rgba(245,239,228,0.55);letter-spacing:0.15em;margin-top:1rem;opacity:0;animation:introFixFadeUp 1s ease-out 2.8s forwards}',
+  '#intro-fix-overlay .prog{margin:2.5rem auto 0;width:clamp(8rem,22vw,14rem);height:1px;background:rgba(245,239,228,0.15);overflow:hidden;opacity:0;animation:introFixFadeUp 0.5s ease-out 3.5s forwards}',
+  '#intro-fix-overlay .prog-bar{height:100%;width:100%;background:linear-gradient(90deg,transparent,#c9a96a,transparent);animation:introFixProgress 2s ease-in-out 3.5s forwards}',
+  '@media(prefers-reduced-motion:reduce){#intro-fix-overlay{display:none}}'
+].join('\n');
+document.head.appendChild(style);
+
+var ov = document.createElement('div');
+ov.id = 'intro-fix-overlay';
+ov.innerHTML = [
+  '<div class="bar bar-top"></div>',
+  '<div class="bar bar-bot"></div>',
+  '<div class="glow"></div>',
+  '<div class="content">',
+  '<div class="icon"><svg width="48" height="48" viewBox="0 0 64 64" fill="none"><rect x="6" y="14" width="52" height="36" rx="1.5" stroke="#FF6B35" stroke-width="1.5"/><path d="M28 26L28 38L38 32Z" fill="#FF6B35"/></svg></div>',
+  '<p class="tag">Una Produzione Siciliana</p>',
+  '<h1><span class="white">Maria Antonina</span><span class="gold">Macaluso</span></h1>',
+  '<p class="prof">Attrice · Cinema Siciliano</p>',
+  '<div class="prog"><div class="prog-bar"></div></div>',
+  '</div>'
+].join('');
+document.body.appendChild(ov);
+document.body.style.overflow = 'hidden';
+setTimeout(function(){
+  ov.remove();
+  document.body.style.overflow = '';
+  style.remove();
+}, duration * 1000 + 500);
+})();
 </script></body></html>
