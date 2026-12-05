@@ -23,7 +23,7 @@ from html.parser import HTMLParser
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-SITE = "https://maria-antonina-macaluso.vercel.app"
+SITE = "https://mariaantoninamacaluso.it"
 
 # Tutti gli URL da testare
 URLS = [

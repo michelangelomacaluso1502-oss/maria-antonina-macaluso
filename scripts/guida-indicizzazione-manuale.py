@@ -155,7 +155,7 @@ def body_page(canvas, doc):
     c.drawRightString(w - 20, h - 10, "Guida operativa")
     c.setFillColor(TEXT_MUTED)
     c.setFont(BODY_FONT, 8)
-    c.drawString(20, 16, "Enciclopedia digitale · maria-antonina-macaluso.vercel.app")
+    c.drawString(20, 16, "Enciclopedia digitale · mariaantoninamacaluso.it")
     c.drawRightString(w - 20, 16, f"Pag. {doc.page - 1}")
     c.setStrokeColor(BORDER)
     c.setLineWidth(0.4)
@@ -243,7 +243,7 @@ def build():
     story.append(add_heading("2.1 Account Google autorizzato", style_h2, level=1))
     story.append(Paragraph(
         "Devi accedere a Google Search Console con lo stesso account Google che ha rivendicato "
-        "la proprietà del sito <b>maria-antonina-macaluso.vercel.app</b>. L'account deve avere "
+        "la proprietà del sito <b>mariaantoninamacaluso.it</b>. L'account deve avere "
         "almeno il ruolo di «Proprietario» o «Utente completo» per poter utilizzare la funzione "
         "«Richiedi indicizzazione». Se non sei sicuro di quale account sia autorizzato, accedi "
         "a search.google.com/search-console con l'account usato per la rivendicazione del "
@@ -253,7 +253,7 @@ def build():
 
     story.append(add_heading("2.2 Proprietà verificata", style_h2, level=1))
     story.append(Paragraph(
-        "La proprietà <b>maria-antonina-macaluso.vercel.app</b> deve essere verificata in Search "
+        "La proprietà <b>mariaantoninamacaluso.it</b> deve essere verificata in Search "
         "Console. La verifica è stata già completata tramite il meta tag google-site-verification "
         "presente nell'HTML della homepage: <i>7k8LbVSFjRug2y5x-E2w6CGy4aYIIqHUaR66LnNMbhQ</i>. "
         "Per verificare lo stato, accedi a Search Console → seleziona la proprietà → guarda in "
@@ -264,7 +264,7 @@ def build():
     story.append(add_heading("2.3 Lista URL da indicizzare", style_h2, level=1))
     story.append(Paragraph(
         "Prepara la lista dei 10 URL principali da ispezionare. Tutti gli URL sono relativi "
-        "al dominio <b>maria-antonina-macaluso.vercel.app</b>:",
+        "al dominio <b>mariaantoninamacaluso.it</b>:",
         style_body
     ))
 
@@ -291,7 +291,7 @@ def build():
     story.append(Spacer(1, 8))
     story.append(Paragraph(
         "URL completo da incollare in Search Console per ciascuna riga: "
-        "<i>https://maria-antonina-macaluso.vercel.app</i> + path della colonna «Path».",
+        "<i>https://mariaantoninamacaluso.it</i> + path della colonna «Path».",
         style_body
     ))
     story.append(PageBreak())
@@ -318,7 +318,7 @@ def build():
         "Se non sei autenticato, inserisci email e password dell'account Google autorizzato. "
         "Se sei già autenticato con un account Google ma non quello giusto, clicca sull'avatar "
         "in alto a destra → «Aggiungi un altro account» → inserisci le credenziali dell'account "
-        "autorizzato per la proprietà maria-antonina-macaluso.vercel.app.",
+        "autorizzato per la proprietà mariaantoninamacaluso.it.",
         style_step
     ))
 
@@ -327,7 +327,7 @@ def build():
         "Una volta autenticato, vedrai la dashboard di Search Console con l'elenco delle "
         "proprietà a cui hai accesso (in alto a sinistra, sotto il logo Google Search Console). "
         "Clicca sul selettore di proprietà (a forma di freccia giù) e seleziona "
-        "<b>maria-antonina-macaluso.vercel.app</b> dall'elenco a discesa.",
+        "<b>mariaantoninamacaluso.it</b> dall'elenco a discesa.",
         style_body
     ))
     story.append(Paragraph(
@@ -341,7 +341,7 @@ def build():
     story.append(add_heading("3.3 Verifica di essere nella proprietà giusta", style_h2, level=1))
     story.append(Paragraph(
         "Dopo aver selezionato la proprietà, in alto a sinistra vedrai il nome del dominio: "
-        "<b>maria-antonina-macaluso.vercel.app</b>. Verifica che sia quello corretto prima di "
+        "<b>mariaantoninamacaluso.it</b>. Verifica che sia quello corretto prima di "
         "procedere. Sotto il nome del dominio vedrai il menu di navigazione con le voci: "
         "«Panoramica», «Prestazioni», «Copertura», «Sitemap», ecc.",
         style_body
@@ -372,7 +372,7 @@ def build():
         style_body
     ))
     story.append(Paragraph(
-        "<b>https://maria-antonina-macaluso.vercel.app/</b>",
+        "<b>https://mariaantoninamacaluso.it/</b>",
         style_url
     ))
     story.append(Paragraph(
@@ -443,7 +443,7 @@ def build():
     ))
 
     story.append(add_heading("URL 1 — Homepage", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/</b>", style_url))
     story.append(Paragraph(
         "La homepage è la pagina più importante del sito. Contiene il Knowledge Panel, tutte le "
         "sezioni principali (Biografia, Filmografia, Altre Produzioni, Angelo Faraci, Timeline, "
@@ -453,7 +453,7 @@ def build():
     ))
 
     story.append(add_heading("URL 2 — Biografia", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/biografia</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/biografia</b>", style_url))
     story.append(Paragraph(
         "Pagina biografia completa con 8 capitoli di vita e cinema, dall'incontro con Angelo "
         "Faraci nel 2019 al film Pochi Attimi (2026). Include BreadcrumbList JSON-LD per aiutare "
@@ -462,7 +462,7 @@ def build():
     ))
 
     story.append(add_heading("URL 3 — Filmografia", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/filmografia</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/filmografia</b>", style_url))
     story.append(Paragraph(
         "Lista di tutti i 10 film con copertine originali, regista, anno, produzione e descrizione. "
         "Pagina cruciale per il Knowledge Panel perché Google estrae da qui la filmografia.",
@@ -470,7 +470,7 @@ def build():
     ))
 
     story.append(add_heading("URL 4 — Collaborazioni", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/collaborazioni</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/collaborazioni</b>", style_url))
     story.append(Paragraph(
         "Sodalizio artistico tra Maria Antonina Macaluso e Angelo Faraci: 7 film condivisi dal "
         "2019 al 2026. Importante per il Knowledge Graph di Google.",
@@ -478,7 +478,7 @@ def build():
     ))
 
     story.append(add_heading("URL 5 — Angelo Faraci", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/angelo-faraci</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/angelo-faraci</b>", style_url))
     story.append(Paragraph(
         "Pagina dedicata al regista Angelo Faraci, compagno artistico e di vita di Maria Antonina. "
         "Importante per la sezione «Compagno» del Knowledge Panel.",
@@ -486,7 +486,7 @@ def build():
     ))
 
     story.append(add_heading("URL 6 — Contatti", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/contatti</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/contatti</b>", style_url))
     story.append(Paragraph(
         "Pagina contatti ufficiale con email, social profiles (Instagram, Facebook, TikTok) e "
         "link a IMDb. Importante per i fact rows del Knowledge Panel.",
@@ -494,7 +494,7 @@ def build():
     ))
 
     story.append(add_heading("URL 7 — FAQ", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/faq</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/faq</b>", style_url))
     story.append(Paragraph(
         "15 domande frequenti per SEO long-tail. Le FAQ appaiono nei risultati Google come "
         "«People also ask» e generano traffico organico importante.",
@@ -502,7 +502,7 @@ def build():
     ))
 
     story.append(add_heading("URL 8 — Photo Book", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/photobook</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/photobook</b>", style_url))
     story.append(Paragraph(
         "Galleria con 84 foto 8K Ultra HD di Maria Antonina Macaluso. Google potrebbe usare "
         "queste foto per il photo carousel del Knowledge Panel.",
@@ -510,7 +510,7 @@ def build():
     ))
 
     story.append(add_heading("URL 9 — Timeline", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/timeline</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/timeline</b>", style_url))
     story.append(Paragraph(
         "Cronologia degli eventi principali dal 2019 al 2026. Aiuta Google a costruire una "
         "narrazione coerente per il Knowledge Graph.",
@@ -518,7 +518,7 @@ def build():
     ))
 
     story.append(add_heading("URL 10 — Premi", style_h2, level=1))
-    story.append(Paragraph("<b>https://maria-antonina-macaluso.vercel.app/premi</b>", style_url))
+    story.append(Paragraph("<b>https://mariaantoninamacaluso.it/premi</b>", style_url))
     story.append(Paragraph(
         "4 premi ricevuti da Maria Antonina: Migliore Attrice Emergente (2021), Premio Speciale "
         "della Giuria Taormina (2022), Attrice Rivelazione Fiuggi (2023), Migliore Attrice "
@@ -572,7 +572,7 @@ def build():
         style_body
     ))
     story.append(Paragraph(
-        "In alternativa, puoi fare una ricerca Google per <i>site:maria-antonina-macaluso.vercel.app</i> "
+        "In alternativa, puoi fare una ricerca Google per <i>site:mariaantoninamacaluso.it</i> "
         "(senza spazi) — Google mostrerà tutti gli URL del sito che ha indicizzato. All'inizio "
         "vedrai 10 risultati, nei prossimi giorni dovresti veder crescere il numero fino a "
         "raggiungere 112 URL totali.",
@@ -630,12 +630,12 @@ def build():
     story.append(add_heading("7.2 Inserisci l'URL della sitemap", style_h2, level=1))
     story.append(Paragraph(
         "In alto alla pagina vedrai un campo di input con il placeholder «Inserisci l'URL "
-        "della sitemap». Il dominio è già precompilato (maria-antonina-macaluso.vercel.app). "
+        "della sitemap». Il dominio è già precompilato (mariaantoninamacaluso.it). "
         "Nel campo di input, digita: <b>/sitemap.xml</b>",
         style_body
     ))
     story.append(Paragraph(
-        "L'URL completo sarà: <i>https://maria-antonina-macaluso.vercel.app/sitemap.xml</i>",
+        "L'URL completo sarà: <i>https://mariaantoninamacaluso.it/sitemap.xml</i>",
         style_url
     ))
 
@@ -662,7 +662,7 @@ def build():
     ))
     checklist = [
         "Accesso a Google Search Console con account autorizzato",
-        "Proprietà maria-antonina-macaluso.vercel.app selezionata",
+        "Proprietà mariaantoninamacaluso.it selezionata",
         "URL 1 (Homepage) ispezionato e richiesto",
         "URL 2 (Biografia) ispezionato e richiesto",
         "URL 3 (Filmografia) ispezionato e richiesto",
@@ -675,7 +675,7 @@ def build():
         "URL 10 (Premi) ispezionato e richiesto",
         "Sitemap inviata a Google (112 URL)",
         "Verifica stato dopo 24 ore in Search Console → Copertura",
-        "Verifica stato dopo 48 ore con site:maria-antonina-macaluso.vercel.app",
+        "Verifica stato dopo 48 ore con site:mariaantoninamacaluso.it",
         "Verifica completa dopo 7 giorni (112 URL indicizzati)",
     ]
     checklist_data = [["☐", item] for item in checklist]
@@ -707,8 +707,8 @@ def build():
         "<b>Contatti utili</b><br/>"
         "• Google Search Console: search.google.com/search-console<br/>"
         "• Help Search Console: support.google.com/webmasters<br/>"
-        "• Verifica stato: site:maria-antonina-macaluso.vercel.app<br/>"
-        "• Sitemap: maria-antonina-macaluso.vercel.app/sitemap.xml<br/>"
+        "• Verifica stato: site:mariaantoninamacaluso.it<br/>"
+        "• Sitemap: mariaantoninamacaluso.it/sitemap.xml<br/>"
         "• Email supporto: mariantonina63@gmail.com",
         style_body
     ))

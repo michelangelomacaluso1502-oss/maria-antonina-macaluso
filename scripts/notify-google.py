@@ -7,32 +7,32 @@ import urllib.error
 from datetime import datetime
 
 INDEXNOW_KEY = "a8f3b7c9d2e1f4a6b8c0d2e4f6a8b0c2"
-HOST = "maria-antonina-macaluso.vercel.app"
+HOST = "mariaantoninamacaluso.it"
 KEY_LOCATION = f"https://{HOST}/{INDEXNOW_KEY}.txt"
 
 URLS = [
-    "https://maria-antonina-macaluso.vercel.app/",
-    "https://maria-antonina-macaluso.vercel.app/biografia",
-    "https://maria-antonina-macaluso.vercel.app/filmografia",
-    "https://maria-antonina-macaluso.vercel.app/collaborazioni",
-    "https://maria-antonina-macaluso.vercel.app/angelo-faraci",
-    "https://maria-antonina-macaluso.vercel.app/contatti",
-    "https://maria-antonina-macaluso.vercel.app/faq",
-    "https://maria-antonina-macaluso.vercel.app/photobook",
-    "https://maria-antonina-macaluso.vercel.app/timeline",
-    "https://maria-antonina-macaluso.vercel.app/premi",
-    "https://maria-antonina-macaluso.vercel.app/festival",
-    "https://maria-antonina-macaluso.vercel.app/articoli",
-    "https://maria-antonina-macaluso.vercel.app/citazioni",
-    "https://maria-antonina-macaluso.vercel.app/collegamenti-esteri",
-    "https://maria-antonina-macaluso.vercel.app/multimedia",
-    "https://maria-antonina-macaluso.vercel.app/film/cio-che-non-ti-ho-detto",
-    "https://maria-antonina-macaluso.vercel.app/film/dont-be-silent",
-    "https://maria-antonina-macaluso.vercel.app/film/provvidenza",
-    "https://maria-antonina-macaluso.vercel.app/film/pietrazita",
-    "https://maria-antonina-macaluso.vercel.app/film/separati-mai",
-    "https://maria-antonina-macaluso.vercel.app/film/il-mistero-di-spartivento",
-    "https://maria-antonina-macaluso.vercel.app/film/pochi-attimi",
+    "https://mariaantoninamacaluso.it/",
+    "https://mariaantoninamacaluso.it/biografia",
+    "https://mariaantoninamacaluso.it/filmografia",
+    "https://mariaantoninamacaluso.it/collaborazioni",
+    "https://mariaantoninamacaluso.it/angelo-faraci",
+    "https://mariaantoninamacaluso.it/contatti",
+    "https://mariaantoninamacaluso.it/faq",
+    "https://mariaantoninamacaluso.it/photobook",
+    "https://mariaantoninamacaluso.it/timeline",
+    "https://mariaantoninamacaluso.it/premi",
+    "https://mariaantoninamacaluso.it/festival",
+    "https://mariaantoninamacaluso.it/articoli",
+    "https://mariaantoninamacaluso.it/citazioni",
+    "https://mariaantoninamacaluso.it/collegamenti-esteri",
+    "https://mariaantoninamacaluso.it/multimedia",
+    "https://mariaantoninamacaluso.it/film/cio-che-non-ti-ho-detto",
+    "https://mariaantoninamacaluso.it/film/dont-be-silent",
+    "https://mariaantoninamacaluso.it/film/provvidenza",
+    "https://mariaantoninamacaluso.it/film/pietrazita",
+    "https://mariaantoninamacaluso.it/film/separati-mai",
+    "https://mariaantoninamacaluso.it/film/il-mistero-di-spartivento",
+    "https://mariaantoninamacaluso.it/film/pochi-attimi",
 ]
 
 payload = {

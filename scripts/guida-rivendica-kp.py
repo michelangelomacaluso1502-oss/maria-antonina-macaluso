@@ -188,7 +188,7 @@ def body_page(canvas, doc):
     # Footer
     c.setFillColor(TEXT_MUTED)
     c.setFont(BODY_FONT, 8)
-    c.drawString(20, 16, "Enciclopedia digitale · maria-antonina-macaluso.vercel.app")
+    c.drawString(20, 16, "Enciclopedia digitale · mariaantoninamacaluso.it")
     c.drawRightString(w - 20, 16, f"Pag. {doc.page - 1}")
     # Linea footer
     c.setStrokeColor(BORDER)
@@ -295,11 +295,11 @@ def build():
 
     story.append(add_heading("2.4 Sito web ufficiale verificato", style_h2, level=1))
     story.append(Paragraph(
-        "Il sito ufficiale <b>maria-antonina-macaluso.vercel.app</b> è già verificato in Google Search Console "
+        "Il sito ufficiale <b>mariaantoninamacaluso.it</b> è già verificato in Google Search Console "
         "(codice verifica: <i>7k8LbVSFjRug2y5x-E2w6CGy4aYIIqHUaR66LnNMbhQ</i>). Questo è un vantaggio competitivo "
         "determinante: Google considererà la rivendicazione più attendibile perché il richiedente controlla già il "
         "dominio ufficiale dell'entità. Verificare di poter accedere a Google Search Console con l'account Google "
-        "personale e di vedere la proprietà «maria-antonina-macaluso.vercel.app» nell'elenco delle proprietà.",
+        "personale e di vedere la proprietà «mariaantoninamacaluso.it» nell'elenco delle proprietà.",
         style_body
     ))
 
@@ -469,12 +469,12 @@ def build():
     story.append(add_heading("4.2 Sezione 2 — Verifica del dominio ufficiale", style_h2, level=1))
     story.append(Paragraph(
         "Google richiede di dimostrare il controllo del dominio ufficiale dell'entità. Per Maria Antonina Macaluso "
-        "il dominio è <b>maria-antonina-macaluso.vercel.app</b>, già verificato in Google Search Console.",
+        "il dominio è <b>mariaantoninamacaluso.it</b>, già verificato in Google Search Console.",
         style_body
     ))
     story.append(Paragraph(
         "Procedura: Google mostrerà un elenco dei domini verificati associati all'account. Selezionare "
-        "<b>maria-antonina-macaluso.vercel.app</b> dall'elenco. Se il dominio non appare, significa che l'account "
+        "<b>mariaantoninamacaluso.it</b> dall'elenco. Se il dominio non appare, significa che l'account "
         "Google utilizzato non è quello verificato — in tal caso, accedere a Search Console dal browser, aggiungere "
         "l'account di Maria Antonina come utente autorizzato della proprietà, e ripetere la procedura.",
         style_body
@@ -728,13 +728,13 @@ def build():
         "Account Google personale di Maria Antonina attivo e funzionante",
         "Email mariantonina63@gmail.com verificata e monitorata",
         "Documento d'identità in corso di validità pronto (PDF o foto alta qualità)",
-        "Google Search Console accessibile con proprietà maria-antonina-macaluso.vercel.app",
+        "Google Search Console accessibile con proprietà mariaantoninamacaluso.it",
         "Profili social pubblici e coerenti (Instagram, Facebook, TikTok, IMDb)",
         "Cercato «Maria Antonina Macaluso» su google.com e trovato il Knowledge Panel",
         "Individuato il menu a tre puntini (⋮) in alto a destra del pannello",
         "Cliccato «Rivendica scheda informativa» nel menu",
         "Compilato la sezione dati anagrafici con esattezza",
-        "Selezionato il dominio maria-antonina-macaluso.vercel.app come dominio ufficiale",
+        "Selezionato il dominio mariaantoninamacaluso.it come dominio ufficiale",
         "Sceglto il metodo di verifica (consigliato: Search Console)",
         "Inviata la richiesta cliccando «Invia richiesta»",
         "Ricevuta email di conferma da search-console-support@google.com",
@@ -771,7 +771,7 @@ def build():
         "• Google Search Console Help: support.google.com/webmasters<br/>"
         "• Knowledge Panel Help: support.google.com/knowledgepanel<br/>"
         "• Wikidata Q140944431: wikidata.org/wiki/Q140944431<br/>"
-        "• Sito ufficiale: maria-antonina-macaluso.vercel.app<br/>"
+        "• Sito ufficiale: mariaantoninamacaluso.it<br/>"
         "• Email: mariantonina63@gmail.com",
         style_body
     ))

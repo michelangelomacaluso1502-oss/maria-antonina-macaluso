@@ -12,7 +12,7 @@ import ssl
 import time
 import json
 
-SITE = "https://maria-antonina-macaluso.vercel.app"
+SITE = "https://mariaantoninamacaluso.it"
 INDEXNOW_KEY = "a8f3b7c9d2e1f4a6b8c0d2e4f6a8b0c2"
 
 # URL principali aggiornati oggi
@@ -92,7 +92,7 @@ def fetch_with_ua(url, ua, timeout=15):
 def indexnow_notify():
     """Notifica IndexNow per tutti gli URL."""
     payload = {
-        "host": "maria-antonina-macaluso.vercel.app",
+        "host": "mariaantoninamacaluso.it",
         "key": INDEXNOW_KEY,
         "keyLocation": f"{SITE}/{INDEXNOW_KEY}.txt",
         "urlList": [f"{SITE}{u}" for u in URLS_TO_PING],
