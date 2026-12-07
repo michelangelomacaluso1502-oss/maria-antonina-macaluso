@@ -5,7 +5,7 @@
 // Questo garantisce che ogni visitatore di ritorno veda immediatamente
 // la versione piu' recente del sito, senza dover fare refresh manuale.
 
-const CACHE_VERSION="mam-v10c-20261208-bodystart";
+const CACHE_VERSION="mam-v10d-20261208-nomedia";
 const CP=`${CACHE_VERSION}-p`,CI=`${CACHE_VERSION}-i`,CS=`${CACHE_VERSION}-s`,CF=`${CACHE_VERSION}-f`;
 const PC=["/","/biografia","/filmografia","/photobook","/faq","/contatti","/angelo-faraci","/manifest.webmanifest","/robots.txt","/sitemap.xml","/icons/icon.svg","/images/hero-maria-antonina.jpg"];
 

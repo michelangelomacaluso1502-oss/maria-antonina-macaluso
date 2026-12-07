@@ -363,4 +363,17 @@
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
+
+  <url>
+    <loc>https://mariaantoninamacaluso.it/news/pochi-attimi-cinema-empire-partinico</loc>
+    <lastmod>2026-12-08T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mariaantoninamacaluso.it/news/pochi-attimi-proiezione-messina</loc>
+    <lastmod>2026-12-08T00:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
