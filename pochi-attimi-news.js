@@ -142,10 +142,31 @@
     }
   }
 
+  // Re-inietta se React rimuove il contenuto
   if(document.readyState === 'loading'){
     document.addEventListener('DOMContentLoaded', inject);
   } else {
     inject();
   }
-  setTimeout(inject, 2000);
+  setTimeout(inject, 500);
+  setTimeout(inject, 1500);
+  setTimeout(inject, 3000);
+  setTimeout(inject, 5000);
+  window.addEventListener('load', inject);
+
+  // MutationObserver: re-inietta se React rimuove il div
+  if(window.MutationObserver){
+    var obs = new MutationObserver(function(){
+      if(!document.getElementById('mam-verified-facts')){
+        inject();
+      }
+    });
+    if(document.body){
+      obs.observe(document.body, {childList:true, subtree:true});
+    } else {
+      document.addEventListener('DOMContentLoaded', function(){
+        obs.observe(document.body, {childList:true, subtree:true});
+      });
+    }
+  }
 })();
