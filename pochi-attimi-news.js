@@ -28,13 +28,18 @@
         ['Presenze', 'Sindaco di Messina Federico Basile, cast artistico, maestranze tecniche, critica cinematografica'],
         ['Tagline', '\u00abQuando la terra trema, il tempo si ferma\u00bb'],
         ['Tema', 'Catastrofi ambientali italiane, terremoto del Belice 1968, terremoto di Messina 1908'],
-        ['Reazione', 'Applausi a scena aperta, pubblico entusiasta, serata definita indimenticabile']
+        ['Reazione', 'Applausi a scena aperta, pubblico entusiasta, serata definita indimenticabile'],
+        ['Distribuzione On Demand', 'Dopo le proiezioni in sala, il film andrà direttamente sul mercato on-demand (annunciato l\'8 dicembre 2026)'],
+        ['Sold out confermati', 'Palermo, Messina, Enna e tutto l\'entroterra siciliano — interesse anche nel Lazio e a Roma'],
+        ['Protagonista', 'Salvatore, interpretato da Angelo Faraci'],
+        ['Rai', 'Angelo Faraci apparso recentemente nella serie «Livatino» su Rai con Michele Placido']
       ],
       sources: [
         ['EventiPress', 'https://www.eventipress.com/2026/10/26/il-neorealismo-di-angelo-faraci-conquista-messina-sold-out-al-multisala-apollo-per-la-prima-di-pochi-attimi/'],
         ['EventiPress (Prima Nazionale)', 'https://www.eventipress.com/2026/10/14/pochi-attimi-il-nuovo-film-di-angelo-faraci-al-cine-apollo-a-messina-la-prima-nazionale/'],
         ['MessinaToday', 'https://www.messinatoday.it/attualita/pochi-attimi-faraci-cinema-apollo.html'],
-        ['RadioAmica', 'https://www.radioamica.it/dal-successo-di-messina-allanteprima-di-partinico-con-pochi-attimi-di-angelo-faraci-protagoniste-maria-antonina-macaluso-e-beatrice-quatrosi/']
+        ['RadioAmica', 'https://www.radioamica.it/dal-successo-di-messina-allanteprima-di-partinico-con-pochi-attimi-di-angelo-faraci-protagoniste-maria-antonina-macaluso-e-beatrice-quatrosi/'],
+        ['CinemaItaliano.info (On Demand)', 'https://www.cinemaitaliano.info/news/95072/pochi-attimi-dopo-la-sala-presto-on-demand.html']
       ]
     },
     '/news/pochi-attimi-cinema-empire-partinico': {
@@ -53,11 +58,17 @@
         ['Sceneggiatura', 'Rosaria Lo Porto'],
         ['Produzione', 'Ancora Cinematografica'],
         ['Distribuzione', 'Corsenal Production Srl'],
-        ['Tema', 'Catastrofi ambientali italiane, terremoto del Belice 1968, terremoto di Messina 1908']
+        ['Tema', 'Catastrofi ambientali italiane, terremoto del Belice 1968, terremoto di Messina 1908'],
+        ['Distribuzione On Demand', 'Dopo le proiezioni in sala, il film andr\u00e0 direttamente sul mercato on-demand (annunciato l\'8 dicembre 2026)'],
+        ['Sold out confermati', 'Palermo, Messina, Enna e tutto l\'entroterra siciliano \u2014 interesse anche nel Lazio e a Roma'],
+        ['Proiezioni future', 'Previste altre proiezioni di esclusiva a sorpresa prima del passaggio on-demand'],
+        ['Protagonista', 'Salvatore, interpretato da Angelo Faraci'],
+        ['Rai', 'Angelo Faraci apparso recentemente nella serie \u00abLivatino\u00bb su Rai con Michele Placido']
       ],
       sources: [
         ['RadioAmica', 'https://www.radioamica.it/dal-successo-di-messina-allanteprima-di-partinico-con-pochi-attimi-di-angelo-faraci-protagoniste-maria-antonina-macaluso-e-beatrice-quatrosi/'],
-        ['MessinaToday (tour dates)', 'https://www.messinatoday.it/attualita/pochi-attimi-faraci-cinema-apollo.html']
+        ['MessinaToday (tour dates)', 'https://www.messinatoday.it/attualita/pochi-attimi-faraci-cinema-apollo.html'],
+        ['CinemaItaliano.info (On Demand)', 'https://www.cinemaitaliano.info/news/95072/pochi-attimi-dopo-la-sala-presto-on-demand.html']
       ]
     },
     '/news/pochi-attimi-venezia-83': {
@@ -76,12 +87,18 @@
         ['Tema', 'Catastrofi ambientali italiane, terremoto del Belice 1968, terremoto di Messina 1908'],
         ['Tagline', '\u00abQuando la terra trema, il tempo si ferma\u00bb'],
         ['Protagoniste', 'Maria Antonina Macaluso (Camporeale, PA) e Beatrice Quatrosi (Partinico, PA)'],
-        ['Tour italiano', '25 Ottobre Messina \u00b7 30 Ottobre Vetralla (Roma) \u00b7 14 Novembre Partinico (Palermo) \u00b7 29 Novembre Santa Margherita di Belice \u00b7 3 Dicembre Nicosia (Enna)']
+        ['Tour italiano', '25 Ottobre Messina \u00b7 30 Ottobre Vetralla (Roma) \u00b7 14 Novembre Partinico (Palermo) \u00b7 29 Novembre Santa Margherita di Belice \u00b7 3 Dicembre Nicosia (Enna)'],
+        ['Distribuzione On Demand', 'Dopo le proiezioni in sala, il film andr\u00e0 direttamente sul mercato on-demand (annunciato l\'8 dicembre 2026)'],
+        ['Sold out confermati', 'Palermo, Messina, Enna e tutto l\'entroterra siciliano \u2014 interesse anche nel Lazio e a Roma'],
+        ['Proiezioni future', 'Previste altre proiezioni di esclusiva a sorpresa prima del passaggio on-demand'],
+        ['Protagonista', 'Salvatore, interpretato da Angelo Faraci (attore trasformista, cast prettamente siciliano e italiano)'],
+        ['Rai', 'Angelo Faraci apparso recentemente nella serie \u00abLivatino\u00bb su Rai con Michele Placido']
       ],
       sources: [
         ['RadioAmica (Venezia)', 'https://www.radioamica.it/pochi-attimi-trionfa-a-venezia-la-camporealese-macaluso-e-la-partinicese-quatrosi-portano-la-sicilia-sul-podio-del-cinema/'],
         ['IMDb', 'https://m.imdb.com/title/tt39376885'],
-        ['CinemaItaliano.info', 'https://www.cinemaitaliano.info/pochiattimi'],
+        ['CinemaItaliano.info (scheda film)', 'https://www.cinemaitaliano.info/pochiattimi'],
+        ['CinemaItaliano.info (On Demand)', 'https://www.cinemaitaliano.info/news/95072/pochi-attimi-dopo-la-sala-presto-on-demand.html'],
         ['MessinaToday (tour)', 'https://www.messinatoday.it/attualita/pochi-attimi-faraci-cinema-apollo.html'],
         ['EventiPress', 'https://www.eventipress.com/2026/10/14/pochi-attimi-il-nuovo-film-di-angelo-faraci-al-cine-apollo-a-messina-la-prima-nazionale/']
       ]
