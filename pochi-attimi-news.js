@@ -113,20 +113,19 @@
     for(var i = 0; i < data.facts.length; i++){
       var label = data.facts[i][0];
       var value = data.facts[i][1];
-      factsHtml += '<div style="display:flex;gap:12px;padding:8px 0;border-bottom:1px solid rgba(201,169,106,0.15)"><strong style="min-width:140px;color:#c9a96a;font-size:13px;text-transform:uppercase;letter-spacing:0.05em">' + label + '</strong><span style="color:#f5efe4;font-size:15px;line-height:1.6">' + value + '</span></div>';
+      factsHtml += '<div style="display:flex;gap:8px;padding:4px 0;border-bottom:1px solid rgba(201,169,106,0.1)"><strong style="min-width:110px;color:#c9a96a;font-size:11px;text-transform:uppercase;letter-spacing:0.04em;flex-shrink:0">' + label + '</strong><span style="color:#f5efe4;font-size:13px;line-height:1.4">' + value + '</span></div>';
     }
     var sourcesHtml = '';
     for(var j = 0; j < data.sources.length; j++){
       var name = data.sources[j][0];
       var url = data.sources[j][1];
-      sourcesHtml += '<li style="margin-bottom:6px"><a href="' + url + '" target="_blank" rel="noopener noreferrer" style="color:#c9a96a;text-decoration:underline;font-size:14px">' + name + '</a></li>';
+      sourcesHtml += '<a href="' + url + '" target="_blank" rel="noopener noreferrer" style="color:#c9a96a;text-decoration:underline;font-size:12px;margin-right:12px">' + name + '</a>';
     }
-    return '<div id="mam-verified-facts" style="background:linear-gradient(135deg,#1a0e0a 0%,#2d1510 100%);border:1px solid rgba(201,169,106,0.3);border-radius:12px;padding:24px;margin:24px 0;font-family:Inter,sans-serif">' +
-      '<h2 style="color:#f5efe4;font-family:Italiana,serif;font-size:28px;margin:0 0 8px">' + data.title + '</h2>' +
-      '<p style="color:rgba(245,239,228,0.7);font-style:italic;font-size:16px;margin:0 0 20px">' + data.subtitle + '</p>' +
-      '<div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:16px 20px;margin-bottom:20px">' + factsHtml + '</div>' +
-      '<div style="margin-top:20px"><p style="color:#c9a96a;font-size:12px;text-transform:uppercase;letter-spacing:0.1em;margin:0 0 10px">Fonti verificate</p><ul style="list-style:none;padding:0;margin:0">' + sourcesHtml + '</ul></div>' +
-      '<p style="color:rgba(245,239,228,0.4);font-size:11px;margin-top:16px;border-top:1px solid rgba(201,169,106,0.1);padding-top:12px">Informazioni verificate da fonti giornalistiche. Aggiornato il 9 dicembre 2026.</p>' +
+    return '<div id="mam-verified-facts" style="background:linear-gradient(135deg,#1a0e0a 0%,#2d1510 100%);border:1px solid rgba(201,169,106,0.3);border-radius:8px;padding:14px 16px;margin:16px 0;font-family:Inter,sans-serif">' +
+      '<h2 style="color:#f5efe4;font-family:Italiana,serif;font-size:20px;margin:0 0 4px;line-height:1.2">' + data.title + '</h2>' +
+      '<p style="color:rgba(245,239,228,0.6);font-style:italic;font-size:13px;margin:0 0 10px">' + data.subtitle + '</p>' +
+      '<div style="background:rgba(0,0,0,0.25);border-radius:6px;padding:8px 12px;margin-bottom:10px">' + factsHtml + '</div>' +
+      '<div style="margin-top:8px"><span style="color:#c9a96a;font-size:10px;text-transform:uppercase;letter-spacing:0.08em;margin-right:8px">Fonti:</span>' + sourcesHtml + '</div>' +
       '</div>';
   }
 
