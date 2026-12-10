@@ -3,7 +3,12 @@
 (function(){
   if(window.__mamIntroLoaded)return;
   window.__mamIntroLoaded=true;
-  window.MAM_SITE_VERSION='v11-20261209-external';
+  window.MAM_SITE_VERSION='v12b-20261209-nobot';
+
+  // SALTA per bot dei motori di ricerca (Googlebot, Bingbot, Yandex, ecc.)
+  // I bot devono vedere il contenuto completo, non l'intro che nasconde il body
+  var botPattern=/Googlebot|Bingbot|Slurp|DuckDuckBot|Baiduspider|YandexBot|Sogou|Exabot|facebot|ia_archiver|AhrefsBot|SemrushBot|bot|crawl|spider/i;
+  if(botPattern.test(navigator.userAgent))return;
 
   // Salta su back/forward (bfcache)
   try{
