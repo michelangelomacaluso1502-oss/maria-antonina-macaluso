@@ -125,4 +125,59 @@ if(target)target.parentNode.insertBefore(d,target);
   window.addEventListener('load',inject);
 })();
 </script>
+
+<script id="mam-copyright-inject">
+(function(){
+  if(document.getElementById('mam-copyright-section'))return;
+  
+  function inject(){
+    if(document.getElementById('mam-copyright-section'))return;
+    var section=document.createElement('div');
+    section.id='mam-copyright-section';
+    section.style.cssText='max-width:768px;margin:0 auto;padding:32px 16px;font-family:Inter,sans-serif;color:#f5efe4';
+    section.innerHTML='<div style="border-top:1px solid rgba(201,169,106,0.2);padding-top:24px">'+
+      '<p style="font-size:12px;color:rgba(245,239,228,0.5);margin:0 0 20px;text-align:center">© 2026 — Sito informativo non ufficiale dedicato a Maria Antonina Macaluso. Contenuti raccolti da fonti pubbliche. Realizzato in Sicilia.</p>'+
+      '<div style="background:rgba(0,0,0,0.3);border:1px solid rgba(201,169,106,0.2);border-radius:8px;padding:20px">'+
+      '<h3 style="color:#c9a96a;font-size:14px;text-transform:uppercase;letter-spacing:0.1em;margin:0 0 12px">Diritti d\'autore e Copyright</h3>'+
+      '<p style="font-size:13px;line-height:1.6;color:rgba(245,239,228,0.7);margin:0 0 10px">Tutti i contenuti presenti su questo sito (testi, immagini, video, loghi) sono protetti dal diritto d\'autore ai sensi della <strong style="color:#c9a96a">legge 22 aprile 1941 n. 633</strong> sulla protezione delle opere dell\'ingegno.</p>'+
+      '<p style="font-size:13px;line-height:1.6;color:rgba(245,239,228,0.7);margin:0 0 10px">È vietata la riproduzione, distribuzione, modifica o adattamento senza autorizzazione. Le opere cinematografiche appartengono ai rispettivi titolari (<strong style="color:#c9a96a">Ancora Cinematografica</strong>, Rai Cinema, Corsenal Production).</p>'+
+      '<p style="font-size:13px;line-height:1.6;color:rgba(245,239,228,0.7);margin:0 0 16px">Le notizie giornalistiche sono citate con link alla fonte originale. Per richieste di autorizzazione, contatti o rimozione contenuti:</p>'+
+      '<div style="background:rgba(201,169,106,0.1);border-radius:6px;padding:14px;text-align:center">'+
+      '<p style="font-size:12px;color:rgba(245,239,228,0.5);margin:0 0 6px">Contatti ufficiali</p>'+
+      '<p style="font-size:14px;color:#c9a96a;margin:0 0 4px"><strong>Instagram:</strong> @mary.macaluso09</p>'+
+      '<p style="font-size:14px;color:#c9a96a;margin:0 0 4px"><strong>Sito:</strong> mariaantoninamacaluso.it</p>'+
+      '<p style="font-size:14px;color:#c9a96a;margin:0"><strong>IMDb:</strong> nm14708762</p>'+
+      '</div>'+
+      '</div>'+
+      '<p style="font-size:11px;color:rgba(245,239,228,0.3);margin:16px 0 0;text-align:center">Sito realizzato con il contributo del team di Ancora Cinematografica. Hosted on GitHub Pages.</p>'+
+      '</div>';
+    
+    // Inserisci prima del footer o alla fine del body
+    var footer=document.querySelector('footer');
+    if(footer){
+      footer.parentNode.insertBefore(section,footer);
+    }else{
+      document.body.appendChild(section);
+    }
+  }
+  
+  if(document.readyState==='loading'){
+    document.addEventListener('DOMContentLoaded',inject);
+  }else{
+    inject();
+  }
+  setTimeout(inject,2000);
+  setTimeout(inject,4000);
+  window.addEventListener('load',inject);
+  
+  // MutationObserver per re-iniettare se React rimuove
+  if(window.MutationObserver){
+    var obs=new MutationObserver(function(){
+      if(!document.getElementById('mam-copyright-section'))inject();
+    });
+    if(document.body)obs.observe(document.body,{childList:true,subtree:true});
+    else document.addEventListener('DOMContentLoaded',function(){obs.observe(document.body,{childList:true,subtree:true});});
+  }
+})();
+</script>
 </body></html>

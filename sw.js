@@ -2,7 +2,7 @@
 // Versione: mam-v11-20261209-external
 // Strategia: NETWORK-FIRST per navigation, stale-while-revalidate per assets.
 
-const CACHE_VERSION="mam-v11-20261209-external";
+const CACHE_VERSION="mam-v12c-20261212-mobfix";
 const CP=`${CACHE_VERSION}-p`,CI=`${CACHE_VERSION}-i`,CS=`${CACHE_VERSION}-s`,CF=`${CACHE_VERSION}-f`;
 const PC=["/","/biografia","/filmografia","/photobook","/faq","/contatti","/angelo-faraci","/manifest.webmanifest","/robots.txt","/sitemap.xml","/icons/icon.svg","/images/hero-maria-antonina.jpg","/intro-loader.js","/af-link-fix.js"];
 
