@@ -1,1 +1,5 @@
-{"version": "20261122-10", "deploy": "2026-11-22T22:00:00Z"}
+{
+ "version": "20261226-1-team-i18n",
+ "deploy": "2026-12-26T18:00:00Z",
+ "changes": "Traduzioni complete 14 lingue x290 stringhe, sezione Il Sito, pagina Michelangelo Macaluso, keywords, sibling JSON-LD reciproco, SW v14"
+}
