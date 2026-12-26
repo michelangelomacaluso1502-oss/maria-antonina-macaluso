@@ -1,13 +1,24 @@
 // Service Worker — Maria Antonina Macaluso
-// Versione: mam-v11-20261209-external
+// Versione: mam-v17-20261227
 // Strategia: NETWORK-FIRST per navigation, stale-while-revalidate per assets.
+// v17: precache dei file traduzioni per switch lingua istantanei anche al primo cambio.
 
-const CACHE_VERSION="mam-v16-20261227";
+const CACHE_VERSION="mam-v17-20261227";
 const CP=`${CACHE_VERSION}-p`,CI=`${CACHE_VERSION}-i`,CS=`${CACHE_VERSION}-s`,CF=`${CACHE_VERSION}-f`;
 const PC=["/","/biografia","/filmografia","/photobook","/faq","/contatti","/angelo-faraci","/news/","/manifest.webmanifest","/robots.txt","/sitemap.xml","/icons/icon.svg","/images/hero-maria-antonina.jpg","/intro-loader.js","/af-link-fix.js"];
 
+// Lingue con traduzione statica: precaricate all'installazione (cache CS, usata da swr)
+const TR=["en","es","fr","de","pt","ru","zh","ja","ar","hi","ko","tr","pl","nl"];
+
 self.addEventListener("install",e=>{
-  e.waitUntil(caches.open(CP).then(c=>c.addAll(PC).catch(()=>{})));
+  e.waitUntil(
+    caches.open(CP).then(c=>c.addAll(PC).catch(()=>{}))
+      .then(()=>caches.open(CS))
+      .then(cs=>Promise.all(TR.map(l=>{
+        const u=self.location.origin+"/translations/"+l+".json";
+        return fetch(u).then(r=>r.status===200?cs.put(u,r):null).catch(()=>null);
+      })))
+  );
   self.skipWaiting();
 });
 

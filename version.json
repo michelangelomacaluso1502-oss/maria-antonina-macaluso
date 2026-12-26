@@ -1,5 +1,5 @@
 {
- "version": "20261227-2-internal",
+ "version": "20261227-3-sw17",
  "deploy": "2026-12-27T00:00:00Z",
- "changes": "Ottimizzazione dati strutturati interni, pulizia sezioni non pubbliche, SW v16"
+ "changes": "SW v17: precache traduzioni per switch lingua istantanei; nessuna modifica al contenuto pubblico"
 }
