@@ -2,9 +2,9 @@
 // Versione: mam-v11-20261209-external
 // Strategia: NETWORK-FIRST per navigation, stale-while-revalidate per assets.
 
-const CACHE_VERSION="mam-v14-20261226-team-i18n";
+const CACHE_VERSION="mam-v15-20261227-michelangelo";
 const CP=`${CACHE_VERSION}-p`,CI=`${CACHE_VERSION}-i`,CS=`${CACHE_VERSION}-s`,CF=`${CACHE_VERSION}-f`;
-const PC=["/","/biografia","/filmografia","/photobook","/faq","/contatti","/angelo-faraci","/news/","/manifest.webmanifest","/robots.txt","/sitemap.xml","/icons/icon.svg","/images/hero-maria-antonina.jpg","/intro-loader.js","/af-link-fix.js"];
+const PC=["/","/biografia","/michelangelo-macaluso","/filmografia","/photobook","/faq","/contatti","/angelo-faraci","/news/","/manifest.webmanifest","/robots.txt","/sitemap.xml","/icons/icon.svg","/images/hero-maria-antonina.jpg","/intro-loader.js","/af-link-fix.js"];
 
 self.addEventListener("install",e=>{
   e.waitUntil(caches.open(CP).then(c=>c.addAll(PC).catch(()=>{})));

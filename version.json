@@ -1,5 +1,5 @@
 {
- "version": "20261226-1-team-i18n",
- "deploy": "2026-12-26T18:00:00Z",
- "changes": "Traduzioni complete 14 lingue x290 stringhe, sezione Il Sito, pagina Michelangelo Macaluso, keywords, sibling JSON-LD reciproco, SW v14"
+ "version": "20261227-1-michelangelo-v2",
+ "deploy": "2026-12-26T22:32:18Z",
+ "changes": "Michelangelo Macaluso v2: schema @graph su tutte le pagine (Facebook, 5 progetti, foto Commons, radici Camporeale), schema Angelo Faraci con collegamento parallelo, pagina dedicata aggiornata, sibling reciproco completo, keywords estese, SW v15"
 }
