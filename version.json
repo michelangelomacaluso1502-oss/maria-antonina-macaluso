@@ -1,5 +1,5 @@
 {
- "version": "20261227-1-michelangelo-v2",
- "deploy": "2026-12-26T22:32:18Z",
- "changes": "Michelangelo Macaluso v2: schema @graph su tutte le pagine (Facebook, 5 progetti, foto Commons, radici Camporeale), schema Angelo Faraci con collegamento parallelo, pagina dedicata aggiornata, sibling reciproco completo, keywords estese, SW v15"
+ "version": "20261227-2-internal",
+ "deploy": "2026-12-27T00:00:00Z",
+ "changes": "Ottimizzazione dati strutturati interni, pulizia sezioni non pubbliche, SW v16"
 }

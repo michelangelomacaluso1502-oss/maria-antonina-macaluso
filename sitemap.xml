@@ -914,10 +914,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
-  <url>
-    <loc>https://mariaantoninamacaluso.it/michelangelo-macaluso</loc>
-    <lastmod>2026-12-26T22:32:18Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 </urlset>
