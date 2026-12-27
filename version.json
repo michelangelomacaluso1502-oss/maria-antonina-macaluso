@@ -1,5 +1,5 @@
 {
- "version": "20261227-3-sw17",
+ "version": "20261227-4-entita",
  "deploy": "2026-12-27T00:00:00Z",
- "changes": "SW v17: precache traduzioni per switch lingua istantanei; nessuna modifica al contenuto pubblico"
+ "changes": "Dati strutturali entita: corretto campo image sull'entita interna (solo JSON-LD, nessuna modifica visibile)"
 }
