@@ -7,7 +7,7 @@ import { Calendar, MapPin, Film, Star, ArrowRight } from "lucide-react";
 import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Pochi Attimi — Proiezione speciale al Cinema Empire di Partinico",
+  title: { absolute: "Pochi Attimi — Proiezione speciale al Cinema Empire di Pa..." },
   description: "Il film Pochi Attimi (2026) con Maria Antonina Macaluso e regia di Angelo Faraci in proiezione speciale al Cinema Empire di Partinico (PA). Data, orario, info biglietti e programmazione.",
   alternates: { canonical: "/news/pochi-attimi-cinema-empire-partinico" },
   openGraph: {

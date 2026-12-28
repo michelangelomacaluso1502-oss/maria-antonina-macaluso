@@ -1414,6 +1414,22 @@ export const VIDEO_GALLERY: VideoItem[] = [
     year: "2026",
     relatedFilm: "Pochi Attimi",
   },
+  {
+    id: "v8",
+    youtubeId: "d3FyNXumujQ",
+    title: "Trailer Pochi Attimi — Angelo Faraci",
+    category: "lungometraggio",
+    year: "2026",
+    relatedFilm: "Pochi Attimi",
+  },
+  {
+    id: "v9",
+    youtubeId: "V9VtF5Zm-vg",
+    title: "Il Mistero di Spartivento — Rai Cinema",
+    category: "lungometraggio",
+    year: "2024",
+    relatedFilm: "Il Mistero di Spartivento",
+  },
 ];
 
 export const FAQS: FAQItem[] = [

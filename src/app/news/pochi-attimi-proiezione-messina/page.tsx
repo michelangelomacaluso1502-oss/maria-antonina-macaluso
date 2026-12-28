@@ -7,7 +7,7 @@ import { Calendar, MapPin, Film, Star, ArrowRight } from "lucide-react";
 import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Pochi Attimi — Proiezione a Messina: il cinema siciliano allo stretto",
+  title: { absolute: "Pochi Attimi — Prima Nazionale Messina 25 Ottobre 2026" },
   description: "Il film Pochi Attimi (2026) di Angelo Faraci, con Maria Antonina Macaluso, in proiezione a Messina. Il cinema siciliano sbarca nello Stretto: data, luogo, programma e cast.",
   alternates: { canonical: "/news/pochi-attimi-proiezione-messina" },
   openGraph: {

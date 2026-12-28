@@ -16,7 +16,8 @@ import type { NextConfig } from "next";
  * 10. SWC minification aggressive
  */
 const nextConfig: NextConfig = {
-  output: "standalone",
+  // GitHub Pages: export statico (i deploy Vercel sono stati eliminati — vedi RECONCILIATION.md)
+  output: "export",
   types: false,
   typescript: {
     ignoreBuildErrors: true,

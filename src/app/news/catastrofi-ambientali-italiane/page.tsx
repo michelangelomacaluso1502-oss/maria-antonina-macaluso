@@ -7,7 +7,7 @@ import { AlertTriangle, History, ExternalLink, Newspaper, Globe } from "lucide-r
 import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Catastrofi ambientali italiane — il film Pochi Attimi",
+  title: { absolute: "Catastrofi ambientali italiane — il film Pochi Attimi — M..." },
   description: "Approfondimento delle catastrofi ambientali italiane raccontate nel film Pochi Attimi di Angelo Faraci: dal terremoto del Belice del 1968 alle alluvioni di Cinque Terre e Sardegna.",
   alternates: { canonical: "/news/catastrofi-ambientali-italiane" },
   openGraph: {

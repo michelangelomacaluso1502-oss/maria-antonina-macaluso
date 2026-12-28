@@ -8,7 +8,7 @@ import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Enciclopedia — Maria Antonina Macaluso",
-  description: "Voce enciclopedica completa su Maria Antonina Macaluso, attrice siciliana nata a Bologna il 9 novembre 2001. Biografia, filmografia, premi, fonti verificate, Wikidata Q140944431, IMDb nm14708762.",
+  description: "Voce enciclopedica completa su Maria Antonina Macaluso, attrice siciliana nata a Bologna il 9 novembre 2001. Biografia, filmografia, premi, fonti verifi...",
   alternates: { canonical: "/enciclopedia-maria-antonina" },
   openGraph: {
     title: "Enciclopedia — Maria Antonina Macaluso (voce completa)",

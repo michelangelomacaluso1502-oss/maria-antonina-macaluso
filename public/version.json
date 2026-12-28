@@ -1,0 +1,5 @@
+{
+ "version": "20261227-4-entita",
+ "deploy": "2026-12-27T00:00:00Z",
+ "changes": "Dati strutturali entita: corretto campo image sull'entita interna (solo JSON-LD, nessuna modifica visibile)"
+}

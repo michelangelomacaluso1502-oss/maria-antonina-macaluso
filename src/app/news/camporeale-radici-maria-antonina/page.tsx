@@ -7,7 +7,7 @@ import { MapPin, History, Grape, Users, Globe2 } from "lucide-react";
 import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Camporeale — radici siciliane di Maria Antonina Macaluso",
+  title: { absolute: "Camporeale — radici siciliane di Maria Antonina Macaluso ..." },
   description: "Approfondimento su Camporeale, paesino della provincia di Palermo dove è cresciuta Maria Antonina Macaluso: storia, cultura, vino e ulivi, tradizione contadina.",
   alternates: { canonical: "/news/camporeale-radici-maria-antonina" },
   openGraph: {

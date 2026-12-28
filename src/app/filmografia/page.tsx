@@ -6,8 +6,7 @@ import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Filmografia",
-  description:
-    "Filmografia completa di Maria Antonina Macaluso: sette film diretti da Angelo Faraci (su otto produzioni totali), da Provvidenza (2021) a Pochi Attimi (2026).",
+  description: "Filmografia completa di Maria Antonina Macaluso: sette film diretti da Angelo Faraci (su otto produzioni totali), da Provvidenza (2021) a Pochi Attimi (...",
   alternates: { canonical: "/filmografia" },
 };
 

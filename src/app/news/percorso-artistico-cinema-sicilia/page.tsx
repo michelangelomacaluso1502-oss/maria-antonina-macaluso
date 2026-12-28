@@ -7,7 +7,7 @@ import { Film, Calendar, Award, MapPin, Users, Star } from "lucide-react";
 import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Percorso artistico — Maria Antonina Macaluso nel cinema",
+  title: { absolute: "Percorso artistico — Maria Antonina Macaluso nel cinema —..." },
   description: "Percorso artistico completo di Maria Antonina Macaluso nel cinema siciliano contemporaneo: dal debutto 2019 con Angelo Faraci al Premio Leone Lungo a Venezia 83 con Pochi Attimi.",
   alternates: { canonical: "/news/percorso-artistico-cinema-sicilia" },
   openGraph: {

@@ -5,9 +5,9 @@ import SeoBoost from "@/components/site/SeoBoost";
 import { SITE } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Biografia",
+  title: { absolute: "Biografia di Maria Antonina Macaluso — Attrice Siciliana" },
   description:
-    "Biografia di Maria Antonina Macaluso — nata a Bologna il 9 novembre 2001, cresciuta a Camporeale (PA). Otto capitoli di vita e di cinema, dall'incontro con Angelo Faraci a Pochi Attimi (2026).",
+    "Biografia di Maria Antonina Macaluso — nata a Bologna il 9 novembre 2001, cresciuta a Camporeale (PA). Otto capitoli di vita e di cinema, dall'incontro ...",
   alternates: { canonical: "/biografia" },
 };
 
