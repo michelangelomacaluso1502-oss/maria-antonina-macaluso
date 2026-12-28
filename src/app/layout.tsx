@@ -886,6 +886,128 @@ const speakableJsonLd = {
   },
 };
 
+// === @graph Michelangelo Macaluso — entità nascosta per Knowledge Graph ===
+// PROMPT MASTER: profilo biografico digitale, 5 progetti web documentati come WebSite,
+// collegamento reciproco con Maria Antonina (fratello/sorella) e Angelo Faraci (solo
+// familiare: knows, NON collaborazioni cinematografiche).
+// Regola: NESSUNA data di nascita completa nei markup pubblici (solo anno).
+const michelangeloGraphJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://mariaantoninamacaluso.it/#michelangelo-macaluso",
+      name: "Michelangelo Macaluso",
+      givenName: "Michelangelo",
+      familyName: "Macaluso",
+      alternateName: ["Michelangelo", "Mike", "_michelangelo15", "__mike15"],
+      gender: "Male",
+      birthDate: "2007",
+      birthPlace: {
+        "@type": "Place",
+        name: "Partinico, Città metropolitana di Palermo, Sicilia",
+        address: { "@type": "PostalAddress", addressLocality: "Partinico", addressRegion: "Palermo", addressCountry: "IT" },
+      },
+      homeLocation: {
+        "@type": "Place",
+        name: "Camporeale, Città metropolitana di Palermo, Sicilia",
+        address: { "@type": "PostalAddress", addressLocality: "Camporeale", addressRegion: "Palermo", addressCountry: "IT" },
+      },
+      nationality: { "@type": "Country", name: "Italia" },
+      jobTitle: ["Sviluppatore Web", "Webmaster", "Digital Creator"],
+      description:
+        "Michelangelo Macaluso, nato a Partinico (Palermo) nel 2007 e cresciuto tra Camporeale e la provincia palermitana, è il fratello di Maria Antonina Macaluso. Sviluppatore web, ha realizzato il sito ufficiale di Maria Antonina Macaluso e il sito ufficiale di Angelo Faraci, ha ideato Gold Events e The Independent Ledger, e ha caricato su Wikimedia Commons la fotografia ufficiale del profilo di Maria Antonina Macaluso. Membro interno di Ancora Cinematografica.",
+      knowsAbout: [
+        "Sviluppo web",
+        "Web design",
+        "SEO",
+        "Web publishing",
+        "Cinema siciliano",
+        "Maria Antonina Macaluso",
+        "Angelo Faraci",
+        "Ancora Cinematografica",
+      ],
+      knowsLanguage: ["it", "scn"],
+      sibling: {
+        "@type": "Person",
+        "@id": "https://mariaantoninamacaluso.it/#maria-antonina-macaluso",
+        name: "Maria Antonina Macaluso",
+        url: "https://mariaantoninamacaluso.it",
+        sameAs: ["https://www.wikidata.org/wiki/Q140944431"],
+      },
+      knows: [
+        {
+          "@type": "Person",
+          name: "Angelo Faraci",
+          url: "https://mariaantoninamacaluso.it/angelo-faraci",
+          sameAs: ["https://www.imdb.com/name/nm11444273/", "https://angelo-faraci.vercel.app"],
+          description: "Regista e sceneggiatore siciliano, compagno di Maria Antonina Macaluso",
+        },
+      ],
+      memberOf: {
+        "@type": "Organization",
+        "@id": "https://mariaantoninamacaluso.it/#ancora-cinematografica",
+        name: "Ancora Cinematografica",
+        description: "Membro interno",
+      },
+      sameAs: [
+        "https://www.facebook.com/michelangelo.macaluso.96",
+        "https://www.instagram.com/_michelangelo15/",
+        "https://www.tiktok.com/@__mike15",
+      ],
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://mariaantoninamacaluso.it/#ancora-cinematografica",
+      name: "Ancora Cinematografica",
+      url: "https://cinematografica.altervista.org",
+      description: "Casa di produzione cinematografica siciliana",
+    },
+    {
+      "@type": "WebSite",
+      name: "Maria Antonina Macaluso — Sito ufficiale",
+      url: "https://mariaantoninamacaluso.it",
+      inLanguage: "it-IT",
+      creator: { "@id": "https://mariaantoninamacaluso.it/#michelangelo-macaluso" },
+    },
+    {
+      "@type": "WebSite",
+      name: "Angelo Faraci — Sito ufficiale",
+      url: "https://angelo-faraci.vercel.app",
+      inLanguage: "it-IT",
+      creator: { "@id": "https://mariaantoninamacaluso.it/#michelangelo-macaluso" },
+    },
+    {
+      "@type": "WebSite",
+      name: "Gold Events by Salvo",
+      url: "https://goldeventsbysalvo.vercel.app",
+      inLanguage: "it-IT",
+      creator: { "@id": "https://mariaantoninamacaluso.it/#michelangelo-macaluso" },
+    },
+    {
+      "@type": "WebSite",
+      name: "Gold Events CT",
+      url: "https://goldeventsct.it",
+      inLanguage: "it-IT",
+      creator: { "@id": "https://mariaantoninamacaluso.it/#michelangelo-macaluso" },
+    },
+    {
+      "@type": "WebSite",
+      name: "The Independent Ledger",
+      url: "https://theindipendentledger.vercel.app",
+      inLanguage: "en",
+      creator: { "@id": "https://mariaantoninamacaluso.it/#michelangelo-macaluso" },
+    },
+    {
+      "@type": "ImageObject",
+      name: "Hero Maria Antonina",
+      contentUrl: "https://mariaantoninamacaluso.it/images/hero-maria-antonina.jpg",
+      creator: { "@id": "https://mariaantoninamacaluso.it/#michelangelo-macaluso" },
+      uploadDate: "2026-11-01",
+    },
+  ],
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="it" dir="ltr" suppressHydrationWarning>
@@ -1039,6 +1161,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableJsonLd) }}
+        />
+        {/* @graph Michelangelo Macaluso — entità nascosta per Knowledge Graph (5 progetti web) */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(michelangeloGraphJsonLd) }}
         />
       </head>
       <body className="min-h-screen bg-noir text-cream antialiased" suppressHydrationWarning>
