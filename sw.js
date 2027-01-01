@@ -1,9 +1,9 @@
 // Service Worker — Maria Antonina Macaluso
-// Versione: mam-v18-20261227
+// Versione: mam-v19-20260101 (photobook unico)
 // Strategia: NETWORK-FIRST per navigation, stale-while-revalidate per assets.
 // v17: precache dei file traduzioni per switch lingua istantanei anche al primo cambio.
 
-const CACHE_VERSION="mam-v18-20261227";
+const CACHE_VERSION="mam-v19-20260101";
 const CP=`${CACHE_VERSION}-p`,CI=`${CACHE_VERSION}-i`,CS=`${CACHE_VERSION}-s`,CF=`${CACHE_VERSION}-f`;
 const PC=["/","/biografia","/filmografia","/photobook","/faq","/contatti","/angelo-faraci","/news/","/manifest.webmanifest","/robots.txt","/sitemap.xml","/icons/icon.svg","/images/hero-maria-antonina.jpg","/intro-loader.js","/af-link-fix.js"];
 
