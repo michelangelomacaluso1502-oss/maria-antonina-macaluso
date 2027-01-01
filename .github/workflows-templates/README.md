@@ -16,22 +16,13 @@ https://github.com/michelangelomacaluso1502-oss/maria-antonina-macaluso
 5. Incolla nel browser GitHub
 6. Clicca "Commit changes..."
 
-## Step 3 — Ripeti per vercel-deploy.yml
-
-1. Clicca "Add file" → "Create new file"
-2. Nel campo filename, digita: `.github/workflows/vercel-deploy.yml`
-3. Copia il contenuto da `.github/workflows-templates/vercel-deploy.yml`
-4. Incolla nel browser
-5. Commit
-
-## Step 4 — Verifica workflow attivi
+## Step 3 — Verifica workflow attivi
 
 1. Vai su tab "Actions" del repo
-2. Dovresti vedere 2 workflow: "Deploy to GitHub Pages" e "Deploy to Vercel"
+2. Dovresti vedere 1 workflow: "Deploy to GitHub Pages"
 3. Il workflow Pages triggera automaticamente ad ogni push
-4. Il workflow Vercel richiede secrets (VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID)
 
-## Step 5 — (Opzionale) Abilita GitHub Pages
+## Step 4 — (Opzionale) Abilita GitHub Pages
 
 1. Repo Settings → Pages
 2. Source: "GitHub Actions"

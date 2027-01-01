@@ -2,11 +2,6 @@
 # Sito principale: https://mariaantoninamacaluso.it
 # Hosted on GitHub Pages (HTTPS enforced)
 
-# === DISALLOW VERCEL (siti deprecatali/eliminati) ===
-# I vecchi deployment Vercel sono stati eliminati ma potrebbero
-# essere ancora indicizzati. Blocco crawlers dal tentare di accedere.
-# Questi URL ritornano 404 ma il blocco robots previene indicizzazione residua.
-
 # === ALLOW TUTTO IL SITO .it ===
 User-Agent: *
 Allow: /
