@@ -25,7 +25,8 @@ export default function PhotoBookPage() {
         subtitle="Un archivio visivo dell'attrice siciliana — 83 scatti classici + 7 scatti Venezia 83"
         breadcrumb={[{ label: "Photo Book" }]}
       />
-      <PhotoBook />
+      {/* Photo Book unico: tutte le 90 foto su questa pagina, visore integrato */}
+      <PhotoBook withLightbox />
     </main>
   );
 }

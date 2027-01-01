@@ -1,5 +1,5 @@
 {
- "version": "20261227-4-entita",
- "deploy": "2026-12-27T00:00:00Z",
- "changes": "Dati strutturali entita: corretto campo image sull'entita interna (solo JSON-LD, nessuna modifica visibile)"
+ "version": "20270101-1-photobook",
+ "deploy": "2027-01-01T00:00:00Z",
+ "changes": "Photo Book unico: tutte le 90 foto su /photobook con visore integrato; pagine singole /photo/N rimosse"
 }
